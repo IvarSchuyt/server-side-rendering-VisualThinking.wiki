@@ -1,5 +1,10 @@
 # Analyseren
+Ik zit weer bij de zelfde opdrachtgever als vorige sprints: Visual Thinking. We kregen de eerste dag uitleg over de drie user-stories die we konden gaan maken. Ik koos voor precies dezelfde die ik voorheen had gemaakt, dus ik gebruik veel van dezelfde ontwerpbeslissingen en ook de oude debriefing.
+
 # Ontwerpen
+Ik heb tijdens het bouwen de living styleguide en mijn oude website gebruikt als voorbeeld om na te bouwen.
+(schetsen voor interactie)
+
 # Bouwen
 [s://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Text/Wrapping_Text](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Text/Wrapping_Text)
 
@@ -15,5 +20,7 @@
 }
 ```
 # Integreren
+Ik heb de site gepubliceerd met cyclic.sh.
+
 # Testen
 
