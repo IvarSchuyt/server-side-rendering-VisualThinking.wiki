@@ -1,7 +1,7 @@
 # Analyseren
 # Ontwerpen
 # Bouwen
-s://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Text/Wrapping_Text
+[s://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Text/Wrapping_Text](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Text/Wrapping_Text)
 
 ```css
 .method-title {
