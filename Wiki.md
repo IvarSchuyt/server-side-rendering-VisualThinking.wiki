@@ -1,4 +1,7 @@
-https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Text/Wrapping_Text
+# Analyseren
+# Ontwerpen
+# Bouwen
+s://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Text/Wrapping_Text
 
 ```css
 .method-title {
@@ -11,3 +14,6 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Text/Wrapping_Text
   font-weight: 800;
 }
 ```
+# Integreren
+# Testen
+
