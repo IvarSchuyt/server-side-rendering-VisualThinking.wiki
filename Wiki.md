@@ -19,6 +19,10 @@ Ik heb tijdens het bouwen de living styleguide en mijn oude website gebruikt als
   font-weight: 800;
 }
 ```
+
+![image](https://user-images.githubusercontent.com/112855849/225748482-aa3da899-c289-4f1f-bbf9-57443b3d2a72.png)
+
+
 # Integreren
 Ik heb de site gepubliceerd met cyclic.sh.
 
