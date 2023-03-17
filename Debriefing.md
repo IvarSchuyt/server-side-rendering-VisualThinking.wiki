@@ -1,13 +1,9 @@
 # Debriefing Visual Thinking
 
 Ivar Schuyt
-
 Datum: 6 maart 2023
-
 Project: Sprint 2 – Visual Thinking
-
 Opdrachtgever: Charley Muhren
-
 Versie 1.0
 
 ## Contactgegevens
