@@ -9,6 +9,7 @@ https://www.figma.com/proto/BcmZb4clafkTX1UM1GN3F2/Prototype-v3-Visual-Thinking-
 (oude website)
 https://ivarschuyt.github.io/fix-the-flow-interactive-website/
 (living styleguide)
+https://sg.vt.student.fdnd.nl/html/headings.html
 
 # Bouwen
 [s://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Text/Wrapping_Text](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Text/Wrapping_Text)
