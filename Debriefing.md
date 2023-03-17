@@ -33,6 +33,7 @@ Op 17 maart lever ik een nieuwe overzichtspagina aan. Alle gebruikte bestanden e
 
 ## Randvoorwaarden
 •	Huisstijl van Visual Thinking
+
 •	Responsive site
 
 ## Gebruikers
