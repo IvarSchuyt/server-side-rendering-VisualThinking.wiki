@@ -39,4 +39,5 @@ Ik heb de site gepubliceerd met cyclic.sh.
 
 # Testen
 (Lighthouse)
+
 ![image](https://user-images.githubusercontent.com/112855849/225868321-e4be96fa-caa7-4b4c-8b4c-aca62dbffe18.png)
