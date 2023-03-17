@@ -8,6 +8,7 @@ Versie 1.0
 
 ## Contactgegevens
 Justus Sturkenboom: [j.p.sturkenboom@hva.nl](mailto:j.p.sturkenboom@hva.nl)
+
 Charley Muhren: [c.j.muhren@hva.nl](mailto:c.j.muhren@hva.nl) 
 
 ## Achtergrondinformatie
