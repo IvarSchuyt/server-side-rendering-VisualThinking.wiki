@@ -16,6 +16,13 @@ https://ivarschuyt.github.io/fix-the-flow-interactive-website/
 
 https://sg.vt.student.fdnd.nl/html/headings.html
 
+
+## Schetsen progressive enhancing
+![IMG_9919](https://user-images.githubusercontent.com/112855849/227917685-4cdfaa77-0e97-4017-b9f4-603a0c213e25.jpg)
+![IMG_9918](https://user-images.githubusercontent.com/112855849/227917696-c9260ea5-39dc-4c9b-b0aa-36b3b50286b7.jpg)
+
+
+
 # Bouwen
 [s://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Text/Wrapping_Text](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Text/Wrapping_Text)
 
