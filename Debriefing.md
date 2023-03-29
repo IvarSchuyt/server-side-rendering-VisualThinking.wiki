@@ -1,5 +1,4 @@
 # Debriefing Visual Thinking
-# Maak een nieuwe
 
 Ivar Schuyt
 
@@ -27,15 +26,15 @@ Visual Thinking is een platform om docenten en studenten aan te moedigen om aan 
 Er moet een manier om prettig te navigeren tussen werkvormen ontwikkeld worden. Dit kan bijvoorbeeld docenten helpen met zoeken welke werkvorm het beste bij hun les past.
 
 ## Doelstelling
-Mijn doel is om een snelle en overzichtelijke manier te maken om onder alle werkvormen te zien welke het beste bij de gebruiker past. Hiermee blijft het thema van de website in stand en wordt tijd voor de gebruiker bespaart.
+Mijn doel is om een snelle en overzichtelijke manier te maken om onder alle werkvormen te zien welke het beste bij de gebruiker past. Hiermee blijft het thema van de website in stand en wordt tijd voor de gebruiker bespaart. Dit wordt gedaan met de rest-API van Visual Thinking.
 
 ## Oplevering
 Op 17 maart lever ik een nieuwe overzichtspagina aan. Alle gebruikte bestanden en code zullen toegankelijk zijn via github.
 
 ## Randvoorwaarden
 •	Huisstijl van Visual Thinking
-
 •	Responsive site
+*       API gebruikt
 
 ## Gebruikers
 De gebruikers van Visual Thinking zijn docenten en studenten van het HBO.
