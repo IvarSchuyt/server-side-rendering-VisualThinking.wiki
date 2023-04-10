@@ -69,6 +69,21 @@ server.get("/", (request, response) => {
 
 ```
 
+## Detailpage inladen
+
+```js
+
+server.get("/method/:slug", (request, response) => {
+  let detailPageUrl = url + "method/" + request.params.slug;
+  const id = request.query.id;
+
+  fetchJson(detailPageUrl).then((data) => {
+    response.render("method", data);
+  });
+});
+
+```
+https://github.com/IvarSchuyt/server-side-rendering-VisualThinking/blob/main/views/description.ejs
 
 # Integreren
 Ik heb de site gepubliceerd met cyclic.sh.
