@@ -40,6 +40,35 @@ https://sg.vt.student.fdnd.nl/html/headings.html
 
 ![image](https://user-images.githubusercontent.com/112855849/225748482-aa3da899-c289-4f1f-bbf9-57443b3d2a72.png)
 
+## Overzicht inladen
+
+``` js
+
+server.get("/", (request, response) => {
+  let methodsUrl = url + "/methods?first=1000";
+  fetchJson(methodsUrl).then((data) => {
+    response.render("index", data);
+  });
+});
+
+```
+
+``` ejs
+
+ <% methods.forEach(method => { %>
+      <section id="section-main">
+       <a href="/method/<%= method.slug %>?id=<%= method.id %>" class="link-detail-page">
+       <p class="method-title"><%= method.title %></p>
+       <img src="<%= method.template?.url %>" onerror="this.src='assets/logo.svg';" class="image-template" alt="foto van <%= method.title %>" />
+        <% method.categories.forEach(category => { %>
+         <span class="categories-hidden"> <%= category.title %> </span>
+        <% }) %> 
+      </a>
+      </section>
+      <% }) %> 
+
+```
+
 
 # Integreren
 Ik heb de site gepubliceerd met cyclic.sh.
